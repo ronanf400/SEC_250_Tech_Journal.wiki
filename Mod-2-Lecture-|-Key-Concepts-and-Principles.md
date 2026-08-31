@@ -1,4 +1,4 @@
-The Secret Word is is
+Secret Word for this lecture is is
 # What is Information Security?
 Information security refers to the processes and methodologies that are designed to protect sensitive information or data from unauthorized access, use and misuse, disclosure, modification, destruction, or disruption.
 
