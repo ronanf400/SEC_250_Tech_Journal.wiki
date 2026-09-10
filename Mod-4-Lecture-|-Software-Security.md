@@ -1,4 +1,4 @@
-Secret Word for this lecture is (lost media)
+Secret Word for this lecture is Trusting
 # Software Security: Overview
 ### Why do we need software security?
 * Increased use of software and web-base applications and Internet of Things (IoT) devices gaining popularity. Most are not using the best/updated practices.
