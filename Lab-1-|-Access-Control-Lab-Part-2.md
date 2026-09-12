@@ -86,4 +86,8 @@ Attack Timeline:
 * I would investigate after 15 failed logins within a short period of time.
 
 
+
+
+
+
 rdesktop doesn't work for RDP without disabling scary sounding things in Windows, OffSec pls fix.
