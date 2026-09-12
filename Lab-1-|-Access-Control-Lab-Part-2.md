@@ -85,4 +85,5 @@ Attack Timeline:
 * If I saw 50 Event ID 4625 entries within 2 minutes, it indicates that someone really wants to rdp into my computer.
 * I would investigate after 15 failed logins within a short period of time.
 
-* rdesktop doesn't work for RDP without disabling scary sounding things in Windows, OffSec pls fix.
+
+rdesktop doesn't work for RDP without disabling scary sounding things in Windows, OffSec pls fix.
