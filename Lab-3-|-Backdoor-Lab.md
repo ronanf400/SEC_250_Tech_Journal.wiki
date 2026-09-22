@@ -88,4 +88,4 @@ To see the results of the rules we created we need to use ausearch.
 * Sending plaintext demonstrated command execution persistence by adding a file that could be used in the future to regain access via a backdoor. If this lab worked correctly the file would be in either C:// or /etc/
 * An attacker could escalate from this by installing other malware that gives them more access, enabling rdp and making an admin user for themselves, or running `sudo rm -rf` to destroy all data.
 * The `ausearch` output for bash-from-nc didn't capture anything for me, however it can be assumed that it would include the executed command, timestamp, user, and if the command succeeded or failed/
-* If the attacked executed on port 443 instead, there would be no logs as our rules only capture port 8001.
+* If the attacked executed on port 443 instead, there would be no logs as our rules only capture port 8001. We could make the rule capture all ports instead to insure every execution attempt is logged.
