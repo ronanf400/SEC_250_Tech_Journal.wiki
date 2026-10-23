@@ -3,4 +3,4 @@ This is Ronan Foley's wiki page for SEC-250-71: Computer & Network Security. Thi
 Also labs and activities I do will be here now.
 
 ### Current Secret Word Sentence Status:
-Cybersecurity is not trusting printers cameras brand
+Cybersecurity is not trusting printers, cameras, brand, or
