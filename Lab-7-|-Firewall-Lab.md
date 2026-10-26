@@ -69,7 +69,7 @@ No dropped attempts, this is because non of the services used in this "attack" w
 
 <img width="1376" height="479" alt="image" src="https://github.com/user-attachments/assets/3a581fc9-6285-4949-a138-1a0b9e2be5ff" />
 
-Port 8888 wasn't blocked, so I made a rule that allows it because Billions must allow port 8888.
+Port 8888 wasn't blocked because nothing reserved it, so I made a rule that allows it because billions must allow port 8888.
 
 6. Successfully connect to the website using the new port on the Kali VM.
 
