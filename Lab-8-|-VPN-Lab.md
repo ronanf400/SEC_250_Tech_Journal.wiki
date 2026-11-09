@@ -64,9 +64,14 @@
 6. Both systems should show a green icon and display the tunnel IP in the connection notification.
 7. Open the command prompt window. Run ipconfig  and find the interface for your new VPN IP address.
 
+<img width="586" height="267" alt="image" src="https://github.com/user-attachments/assets/dc9bb395-e9f0-461d-9ba5-eaf567896f8b" />
+
+<img width="384" height="226" alt="image" src="https://github.com/user-attachments/assets/d2789ccf-cbb3-4bf5-833e-9f0cba128a30" />
 
 8. Ping each other’s VPN IP address (10.X.X.X) to verify connectivity via the tunnel.
 
+<img width="498" height="244" alt="image" src="https://github.com/user-attachments/assets/cb290830-e911-418b-8ff9-1d219a31a8ae" />
+<img width="623" height="407" alt="image" src="https://github.com/user-attachments/assets/f65cf657-2722-4d25-8684-922ca81e5b76" />
 
 # Deliverable 6:
 ### Part 4: VPN Log Analysis:
@@ -74,13 +79,34 @@
 2. You can also check the Windows Event Viewer: Press Win + R, type eventvwr.msc, navigate to Windows Logs, then Application and filter by source “Open VPN”
 
 * VPN Tunnel UP
-  *<img width="811" height="397" alt="image" src="https://github.com/user-attachments/assets/164a92ca-5987-4b05-87d1-3f8d6d88e06a" />
+  * <img width="811" height="397" alt="image" src="https://github.com/user-attachments/assets/164a92ca-5987-4b05-87d1-3f8d6d88e06a" />
+* Initialization Sequence Completed:
+  * <img width="731" height="123" alt="image" src="https://github.com/user-attachments/assets/1b106bf6-249d-4681-bb2a-0deb2117c77c" />
+* Ping eachother:
+  * <img width="287" height="84" alt="image" src="https://github.com/user-attachments/assets/2adcddff-391f-43c4-bb74-cb55d0e47074" />
+* Disconnect VPN:
+  * <img width="681" height="141" alt="image" src="https://github.com/user-attachments/assets/7ff525b5-38a7-45c1-8b88-fc73a5e75df5" />
 * Incorrect key:
   * <img width="819" height="327" alt="image" src="https://github.com/user-attachments/assets/f7def618-4073-4de2-94d0-28ffd208e925" />
 
-
-# Deliverables 7-8:
+# Deliverables 7:
 ### Part 5: Other Windows Artifacts:
 * If you disconnected the VPNs in the last deliverable, reconnect and make sure the right key is back in the config file.
+
+* Route print: Shows active connections?
+  * <img width="655" height="390" alt="image" src="https://github.com/user-attachments/assets/640f8986-8c27-4812-badd-c507aba826c8" />
+* ipconfig /all: Shows information about the VPN's network interface
+  * <img width="658" height="314" alt="image" src="https://github.com/user-attachments/assets/c444ede2-103f-44d8-80c6-b0d138896a61" />
+* netstat -an: Shows open tcp/udp ports and their status
+  * <img width="614" height="472" alt="image" src="https://github.com/user-attachments/assets/d0cf2e22-f9e6-4802-9c4c-49ecf2ad7c99" />
+* netstat -b: Shows what programs have opened connections
+  * <img width="639" height="275" alt="image" src="https://github.com/user-attachments/assets/fbafa68d-3b5e-437b-8fe1-3e45e51940e9" />
+* Event Viewer: Somehow doesn't capture Open VPN logs?
+  * <img width="690" height="301" alt="image" src="https://github.com/user-attachments/assets/871f38fc-cf51-45c6-bf6c-5273cddbd907" />
+* Windows Firewall Log: Shows logs from the VPN connection
+  * <img width="752" height="427" alt="image" src="https://github.com/user-attachments/assets/ab356a1c-1e8b-471a-a704-f9806e382431" />
+
+# Deliverable 8:
+If you were to use asymmetric encryption you would have to send a symmetric key over the internet via asymmetric encryption. This would be significantly easier as both parties wouldn't have to find another secure way to send the key to each other and there wouldn't be a risk of the symmetric key getting leaked as the key could be changed every time, but the connection would take longer to initialize.
 
 https://docs.google.com/document/d/1ORiaEMzKH_5syjoR6u4w93N0-3YeAexzplMzN46vTwI/edit?tab=t.0
