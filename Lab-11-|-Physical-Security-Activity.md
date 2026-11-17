@@ -8,6 +8,7 @@
 * Locks:  Programmable - delay $2,500
 * Total: $193,500, $6,500 left
 
+### Explanation:
 * Windows: Choosing tempered glass windows offers a strong middle ground; tempered glass windows are much harder to shatter than normal glass and are $10,000 cheaper than acrylic
 * 9-foot fence: too tall to easily climb and taller than any ladder that would easily fit in a car.
 * Walls (Inner/Outer): Outer walls are fire resistant and inner walls are steel. The outer walls are fire resistant so that it doesn't burn down from an external fire, inner walls are steel to prevent the fire from reaching the servers as they need more protection than the outside.
